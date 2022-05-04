@@ -1,5 +1,11 @@
 # Liste des tâches
 (1...n) -> Difficulté (suite fibonacci)
+
+## Projet
+
+- [ ] Description fonctionnelle du projet dans le wiki.
+- [ ] Description de l'architecture technique dans le wiki (à schématiser).
+
 ## Front
 ### 3D
 - Créer la scène (1)
