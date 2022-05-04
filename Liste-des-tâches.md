@@ -5,6 +5,7 @@
 
 - [ ] Description fonctionnelle du projet dans le wiki.
 - [ ] Description de l'architecture technique dans le wiki (à schématiser).
+- [ ] Répartir les rôles de chacun.
 
 ## Front
 ### 3D
