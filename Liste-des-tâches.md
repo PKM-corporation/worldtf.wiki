@@ -5,7 +5,8 @@
 
 - [ ] Description fonctionnelle du projet dans le wiki.
 - [ ] Description de l'architecture technique dans le wiki (à schématiser).
-- [ ] Répartir les rôles de chacun.
+- [X] Répartir les rôles de chacun.
+  > - [X] 04/05/2022 17:39. Fait en bas de ce document.
 
 ## Front
 ### 3D
