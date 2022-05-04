@@ -1,4 +1,5 @@
 # Liste des tâches
+(1...n) -> Difficulté (suite fibonacci)
 ## Front
 ### 3D
 - Créer la scène (1)
