@@ -4,6 +4,7 @@
 ## Projet
 
 - [ ] Description fonctionnelle du projet dans le wiki.
+- [ ] Description intérêts/objectifs pédagogiques dans le wiki (MongoDB, 3d, etc).
 - [ ] Description de l'architecture technique dans le wiki (à schématiser).
 - [X] Répartir les rôles de chacun.
   > - [X] 04/05/2022 17:39. Fait en bas de ce document.
