@@ -15,7 +15,7 @@
 ### Sons
 - Implémenter les sons (2)
 - Trouver des sons (2) (SFX & BGM)
-### Bonus :
+### Bonus 
 - Système de chat (5)
 - Menu paramètres (2)
 - Interface d’interaction social (3)
@@ -27,7 +27,7 @@
 ### Algo
 - système de déplacement (13)
 - Serveur websocket (1)
-### Bonus :
+### Bonus 
 - système de chat (5)
 - système social (amis…) (5)
 - Hébergement (?)
