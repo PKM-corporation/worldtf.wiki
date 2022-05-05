@@ -11,7 +11,7 @@
 
 ### Types
 
-Il y a plusieurs type de data envoyé par le client et le serveur.
+Il y a plusieurs types de data envoyées par le client et le serveur.
 
 | **Type** | **Exemple** | **Explication** |
 |:---------|:--------------|:----------------|
